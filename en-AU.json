@@ -198,6 +198,9 @@
             "practice-label": "Practice Only",
             "notify-label": "Notify",
             "per-level-error": "You must be in a level to edit per-level configs",
+            "disabled-tab": "Disabled",
+            "global-tab": "Global",
+            "perlevel-tab": "Per-Level",
             "info-alert": {
                 "title": "Auto Range help",
                 "text": "Ranges allow you to have a module <cg>auto-activate</c> or <cr>deactivate</c> when your percentage is in a specified range.\nEnable will turn the module <cg>on</c> when in the range.\nDisable will turn the module <cr>off</c> when in the range."
@@ -325,6 +328,7 @@
             "startpos-switcher/prev-bind": "Prev:",
             "startpos-switcher/show-name": "Show Name",
             "startpos-switcher/opacity": "Opacity:",
+            "startpos-switcher/show-keybinds": "Edit Keybinds",
             "smart-startpos": "Smart Startpos",
             "custom-respawn-time": "Custom Respawn Time",
             "instant-restart/practice": "Practice",
@@ -423,6 +427,7 @@
             "noclip/player2/max-deaths": "Max Deaths:",
             "show-hitboxes-on-death/death-object-only": "Death Object Only",
             "show-hitboxes-on-death/trail": "Hitbox Trail",
+            "show-hitboxes-on-death/noclip-objects": "Noclip Objects",
             "gradient-bg/rotation": "Direction:",
             "search-on-keypress": "Search on Keypress",
             "disable-shortcuts": "Disable Shortcuts",
@@ -555,6 +560,7 @@
             "show-hitboxes/hazard-colour": "",
             "show-hitboxes/solid-colour": "",
             "show-hitboxes-on-death": "Shows object hitboxes on death",
+            "show-hitboxes-on-death/noclip-objects": "Shows the hitboxes for objects when you die to them with noclip on",
             "no-particles-adv": "Disable specific particles in the game",
             "no-particles-adv/dash-orb-particles": "Disables particles when using a dash orb",
             "no-particles-adv/coin-particles": "Disables particles on collectible objects such as coins",
@@ -787,7 +793,8 @@
             "menu-snow": "Adds snow to the title screen",
             "show-hitboxes/circle-player-hitbox": "Shows the rarely used circle hitbox on the player",
             "startpos-switcher/layout": "Move the position of the startpos switcher UI",
-            "best-in-percentage/hide-from-startpos": "Hides the percentage when playing from a startpos"
+            "best-in-percentage/hide-from-startpos": "Hides the percentage when playing from a startpos",
+            "startpos-switcher/show-keybinds": "Opens the vanilla Geometry Dash keybinds popup"
         }
     }
 }
