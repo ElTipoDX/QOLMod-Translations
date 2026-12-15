@@ -90,7 +90,7 @@
             "change-font-button": "Cambiar fuente",
             "safe-mode-view-reason-button": "Mostrar el motivo",
             "export-to-file-button": "Exportar archivo",
-            "import-from-file-button": "Importar archivo",
+            "import-from-file-button": "Importar un archivo",
             "language-contributors-button": "Ver traductores",
             "cancel-button": "Cancelar",
             "confirm-button": "Confirmar",
@@ -131,14 +131,14 @@
             "title-image": "Editar imagen de fondo"
         },
         "edit-keybind-ui": {
-            "title": "Editar atajos del teclado",
+            "title": "Asignación de teclas",
             "no-keybind": "Sin tecla asignada",
             "toggle-mode-title": "Alternar",
             "hold-mode-title": "Mantener",
             "hold-inverted-mode-title": "Mantener (invertido)",
-            "toggle-mode-info": "<cc>Activa o desactiva</c> la opción al momento de <cl>presionar</c> una tecla o una combinación de teclas",
-            "hold-mode-info": "<cg>Activa</c> la opción cuando presionas una tecla o una combinación de teclas.\n<cr>Se desactiva</c> al soltarla.",
-            "hold-inverted-mode-info": "<cr>Desactiva</c> la opción cuando presionas una tecla o una combinación de teclas.\n<cg>Se activa</c> al soltarla."
+            "toggle-mode-info": "<cc>Activa o desactiva</c> la opción al momento de <cl>presionar</c> un atajo del teclado",
+            "hold-mode-info": "<cg>Activa</c> la opción cuando presionas un atajo del teclado.\n<cr>Se desactiva</c> al soltarla.",
+            "hold-inverted-mode-info": "<cr>Desactiva</c> la opción cuando presionas un atajo del teclado.\n<cg>Se activa</c> al soltarla."
         },
         "language-credits": {
             "title": "Créditos de traducción",
@@ -159,7 +159,7 @@
             "title": "Seleccionar fuente",
             "japanese-supported": "Esta fuente admite Hiragana, Katakana y Kanji (Japonés)",
             "russian-supported": "Esta fuente admite el sistema de escritura cirílico (Ruso)",
-            "korean-supported": "Esta fuente admite el sistema de escritura Hangul. (Coreano)",
+            "korean-supported": "Esta fuente admite el sistema de escritura Hangul (Coreano)",
             "chinese-supported": "Esta fuente admite el sistema de escritura Hanzi (Chino)"
         },
         "create-custom-reward": {
@@ -219,8 +219,8 @@
         },
 	"options-ui": {
             "seperate-alert": {
-                "title": "Opciones separadas",
-                "text": "Las <cc>opciones</c> no han sido eliminadas.\nAhora se encuentran en menús separados para <cy>cada</c> jugador.\nPuedes acceder a ellas con el botón [+] junto al texto <cl>Jugador 1</c> y <cl>Jugador 2</c>"
+                "title": "Ajustes adicionales",
+                "text": "Los <cc>ajustes adicionales</c> para cada opción no se han eliminado.\nAhora se encuentran en menús separados para <cy>cada</c> jugador.\nPuedes acceder a ellos con el botón [+] junto al texto <cl>Jugador 1</c> y <cl>Jugador 2</c>"
             }
         },
         "iconic": {
@@ -249,9 +249,9 @@
             "enabled-label": "Activado",
             "practice-label": "Solo en práctica",
             "notify-label": "Avisar",
-            "per-level-error": "Debes estar dentro de un nivel para editar los ajustes específicos para cada nivel",
+            "per-level-error": "Debes ingresar a un nivel para editar los rangos de ese nivel",
             "disabled-tab": "Desactivado",
-            "global-tab": "Global",
+            "global-tab": "Todos",
             "perlevel-tab": "Nivel específico",
             "info-alert": {
                 "title": "Guía para usar los rangos automáticos",
@@ -380,6 +380,7 @@
             "startpos-switcher/prev-bind": "Anterior:",
             "startpos-switcher/show-name": "Mostrar su nombre",
             "startpos-switcher/opacity": "Opacidad:",
+            "startpos-switcher/show-keybinds": "Asignación de teclas",
             "smart-startpos": "Startpos preciso",
             "custom-respawn-time": "Tiempo de reaparición per.",
             "instant-restart/practice": "Modo práctica",
@@ -543,7 +544,7 @@
             "search/options-colour": "Color de las opciones:",
             "all-plat": "Habilitar todos los vehículos",
             "preload-language-font": "Precargar la fuente del idioma",
-            "temp-load-language": "Cargar archivo",
+            "temp-load-language": "Cargar un archivo",
             "zoom-pause-menu": "Zoom al pausar",
             "zoom-pause-menu/zoom-with-scroll": "Usar la rueda del ratón",
             "zoom-pause-menu/zoom-with-touch": "Usar los dedos",
@@ -762,7 +763,7 @@
             "noclip/player2/use-max-deaths": "Permite que el jugador muera cuando el contador de muertes de la opción ignorar daño supera el límite máximo de muertes establecido",
             "show-hitboxes-on-death/death-object-only": "Muestra solo la caja de colisión del objeto con el que moriste",
             "show-hitboxes-on-death/trail": "Permite que la opción \"Trazar colisiones\" funcione junto con la opción \"Mostrar colisiones al morir\"",
-            "search-on-keypress": "Cambia a la pestaña de búsqueda cuando presionas una tecla o una combinación de teclas",
+            "search-on-keypress": "Cambia a la pestaña de búsqueda cuando presionas un atajo del teclado",
             "disable-shortcuts": "Desactiva los accesos directos en pantalla",
             "shortcut/open-settings": "Abre el menú de ajustes",
             "shortcut/restart-attempt": "Reinicia el intento actual si estás en un nivel",
@@ -770,7 +771,7 @@
             "safe-mode/end-screen-cheat-indicator": "Muestra un indicador de uso de trampas en la pantalla final",
             "tps-bypass": "Permite que las físicas de tu juego se actualicen a una \"tasa de refresco\" diferente a 240Hz",
             "hitbox-trail/darken-by-age": "Hace que el trazo se vuelva más oscuro cuanto más tiempo esté en pantalla",
-            "notifications": "Muestra una notificación cada vez que activas o desactivas una opción mediante una combinación de teclas o un acceso directo",
+            "notifications": "Muestra una notificación cada vez que activas o desactivas una opción mediante un atajo del teclado o un acceso directo",
             "notifications/test": "Envía una notificación de ejemplo",
             "notifications/right": "Muestra las notificaciones al lado derecho de la pantalla.",
             "notifications/blur": "Desenfoca el fondo detrás de las notificaciones.\nPara hacerlo, necesitas el mod <cc>Blur API</c>",
@@ -833,7 +834,7 @@
             "show-trajectory": "Muestra la trayectoria que seguirá el jugador si hace clic o no",
             "show-trajectory/player1": "Muestra la trayectoria del jugador 1",
             "show-trajectory/player2": "Muestra la trayectoria del jugador 2",
-            "shortcut/back-button": "Te permite retroceder entre los menús simulando la tecla Escape.\nÚtil en iOS, donde no hay un botón físico para volver atrás.\nPuedes activar esta opción con el botón de la esquina inferior derecha o asignarle un atajo de teclado si la tecla Escape no te funciona.",
+            "shortcut/back-button": "Te permite retroceder entre los menús simulando la tecla Escape.\nÚtil en iOS, donde no hay un botón físico para volver atrás.\nPuedes activar esta opción con el botón de la esquina inferior derecha o asignarle un atajo del teclado si la tecla Escape no te funciona.",
             "editor-wave-trail": "Muestra trazo del wave del jugador o los jugadores en el modo editor",
             "show-button-in-editor": "Muestra el botón para abrir el menú del mod dentro del editor",
             "show-button-in-endscreen": "Muestra el botón para abrir el menú del mod en la pantalla final",
@@ -842,9 +843,10 @@
             "show-trajectory/player1/hitbox-trail": "Muestra el trazo de la colisión de la trayectoria del jugador",
             "show-trajectory/player2/hitbox-trail": "Muestra el trazo de la colisión de la trayectoria del jugador",
             "menu-snow": "Agrega nieve a la pantalla principal",
-            "show-hitboxes/circle-player-hitbox": "Muestra la caja de colisión circular en el jugador, raramente usada la verdad",
+            "show-hitboxes/circle-player-hitbox": "Muestra la caja de colisión circular del jugador, raramente usada la verdad",
 	        "startpos-switcher/layout": "Te permite cambiar la posición de los botones para navegar entre los startpos",
-            "best-in-percentage/hide-from-startpos": "Oculta el porcentaje de tu mejor progreso al jugar desde un startpos"
+            "best-in-percentage/hide-from-startpos": "Oculta el porcentaje de tu mejor progreso al jugar desde un startpos",
+            "startpos-switcher/show-keybinds": "Abre la ventana de asignación de teclas nativa de Geometry Dash"
         }
     }
 }
